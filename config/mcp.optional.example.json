@@ -1,0 +1,15 @@
+{
+  "_comment": "Пример. Подставь реальные команды вашего Allure MCP и uTrack MCP и перенеси блоки в .gemini/settings.json (mcpServers). Токены только из переменных окружения.",
+  "mcpServers": {
+    "allure": {
+      "command": "TODO: команда запуска Allure MCP",
+      "args": ["TODO"],
+      "env": { "ALLURE_TOKEN": "$ALLURE_TOKEN" }
+    },
+    "utrack": {
+      "command": "TODO: команда запуска uTrack MCP",
+      "args": ["TODO"],
+      "env": { "UTRACK_TOKEN": "$UTRACK_TOKEN" }
+    }
+  }
+}

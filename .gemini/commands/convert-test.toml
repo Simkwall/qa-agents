@@ -1,0 +1,9 @@
+description = "Перевести тест или Page Object с Java на Kotlin или TypeScript"
+prompt = """
+Делегируй субагенту `test-converter` перевод одного файла или небольшой группы файлов.
+
+Что и куда переводить (пути, целевой стек):
+{{args}}
+
+Если нужно перевести много файлов (папку, проект), не делай это здесь: подскажи команды `node scripts/orchestrator.mjs init|run|status --target <kotlin|ts>`.
+"""

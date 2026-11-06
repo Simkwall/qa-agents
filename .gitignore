@@ -1,0 +1,4 @@
+.env
+node_modules/
+manifest/*.json
+!manifest/.gitkeep

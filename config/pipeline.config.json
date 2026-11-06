@@ -1,0 +1,54 @@
+{
+  "source": {
+    "stack": "java-playwright",
+    "root": "../source-java-repo",
+    "groups": [
+      { "kind": "page", "regex": "Page\\.java$" },
+      { "kind": "test", "regex": "Test\\.java$" }
+    ]
+  },
+  "targets": {
+    "kotlin": {
+      "root": "../target-kotlin-repo",
+      "skill": "convert-java-to-kotlin",
+      "layout": {
+        "default": { "from": "src/test/java", "to": "src/test/kotlin", "ext": ".kt" }
+      },
+      "verify": {
+        "compile": "./gradlew compileTestKotlin --console=plain",
+        "test": "./gradlew test --tests \"*{class}\" --console=plain"
+      }
+    },
+    "ts": {
+      "root": "../target-ts-repo",
+      "skill": "convert-java-to-ts",
+      "layout": {
+        "default": { "from": "src/test/java", "to": "tests", "ext": ".spec.ts" },
+        "page": { "from": "src/test/java", "to": "pages", "ext": ".ts" }
+      },
+      "verify": {
+        "compile": "npx tsc --noEmit",
+        "test": "npx playwright test {file}"
+      }
+    }
+  },
+  "sourceVerify": {
+    "test": "./gradlew test --tests \"*{class}\" --console=plain"
+  },
+  "gemini": {
+    "bin": "gemini",
+    "model": null,
+    "writeApprovalMode": "auto_edit",
+    "reviewApprovalMode": "default",
+    "timeoutMin": 15
+  },
+  "limits": {
+    "maxAttempts": 5,
+    "errorTailChars": 4000
+  },
+  "git": {
+    "branchPrefix": "agents/convert",
+    "protectedBranches": ["main", "master"]
+  },
+  "manifestDir": "manifest"
+}

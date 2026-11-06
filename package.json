@@ -1,0 +1,11 @@
+{
+  "name": "qa-agents-pipeline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "init:kotlin": "node scripts/orchestrator.mjs init --target kotlin",
+    "init:ts": "node scripts/orchestrator.mjs init --target ts",
+    "status:kotlin": "node scripts/orchestrator.mjs status --target kotlin",
+    "status:ts": "node scripts/orchestrator.mjs status --target ts"
+  }
+}
