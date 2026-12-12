@@ -10,7 +10,7 @@ GEMINI.md                       роутер: правила маршрутиз�
 .gemini/agents/                 test-writer, test-reviewer (read-only), test-converter
 .gemini/skills/                 write-autotest, review-autotest, convert-java-to-kotlin, convert-java-to-ts
 .gemini/commands/               /write-test, /review-test, /convert-test
-.gemini/settings.json           MCP (Playwright). Allure и uTrack: см. config/mcp.optional.example.json
+.gemini/settings.json           MCP (Playwright). Allure и YouTrack: см. config/mcp.optional.example.json
 config/pipeline.config.json     пути репозиториев, раскладка файлов, команды сборки/тестов, лимиты
 prompts/                        шаблоны промптов оркестратора (convert, fix, review)
 scripts/orchestrator.mjs        массовая конвертация с манифестом и возобновлением
