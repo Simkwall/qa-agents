@@ -1,6 +1,7 @@
 {
   "name": "qa-agents-pipeline",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "init:kotlin": "node scripts/orchestrator.mjs init --target kotlin",

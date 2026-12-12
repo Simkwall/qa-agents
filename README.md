@@ -54,3 +54,7 @@ node scripts/orchestrator.mjs pr     --target kotlin [--push]       # ветка
 ## Дальше
 
 Пилот на одном небольшом проекте → общий слой вручную → правила в skills → масштабирование → роутер и команды → голос (Whisper + хоткей, вызов `gemini -p`).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
